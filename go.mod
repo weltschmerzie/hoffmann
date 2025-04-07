@@ -10,7 +10,7 @@ require (
 	github.com/joho/godotenv v1.5.1
 	github.com/trietmn/go-wiki v1.0.1
 	github.com/zmb3/spotify/v2 v2.4.1
-	golang.org/x/oauth2 v0.28.0
+	golang.org/x/oauth2 v0.29.0
 	google.golang.org/api v0.227.0
 )
 
